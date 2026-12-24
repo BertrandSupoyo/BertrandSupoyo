@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 185" width="960" height="185">
+<rect width="960" height="185" rx="14" fill="#10263b"/>
+<g font-family="Segoe UI,Arial,sans-serif"><text x="40" y="50" font-size="15" letter-spacing="3" fill="#69dfc5">COMPUTER SCIENCE  /  MANADO, INDONESIA</text>
+<text x="38" y="105" font-weight="700" font-size="43" fill="white">Bertrand Emmanuel Supoyo</text>
+<text x="40" y="149" font-size="21" fill="#c2d5e8">Industrial data systems and process optimization</text></g>
+<g stroke="#46708b" stroke-width="3" fill="none"><path d="M688 90H735V42H810V90H898M735 90V138H810V90"/></g>
+<g fill="#69dfc5"><circle cx="688" cy="90" r="9"/><circle cx="735" cy="42" r="9"/><circle cx="735" cy="138" r="9"/><circle cx="810" cy="90" r="9"/><circle cx="898" cy="90" r="9"/></g></svg>
